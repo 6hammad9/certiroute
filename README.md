@@ -1,5 +1,7 @@
 # CertiRoute
 
+**English** · [Deutsch](README.de.md)
+
 **[Open the live app](https://certiroute.streamlit.app)** &middot; no login, no install.
 Reviewing a finished day runs entirely on measurements committed to this
 repository, so it costs nothing and works on a cold deployment.
